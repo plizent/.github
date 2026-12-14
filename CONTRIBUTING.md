@@ -21,6 +21,7 @@ You can contribute by:
 - Adding or improving tests
 - Reviewing pull requests
 - Joining discussions
+- Reporting accessibility barriers
 
 > [!TIP]
 > You don't need to write code to make a valuable contribution.
@@ -222,6 +223,7 @@ To help keep our projects consistent and maintainable, please follow the coding 
 - Follow the repository's coding standards and style guides.
 - Write or update tests when your changes affect existing or new functionality.
 - Update documentation when your changes affect users or contributors.
+- Check accessibility for anything users see, read, or run. See [ACCESSIBILITY.md](ACCESSIBILITY.md).
 
 > [!NOTE]
 > Language-specific coding standards and development guidelines are documented in each repository. Please follow the repository's documentation instead of applying a common style across all projects.
@@ -237,6 +239,7 @@ Before opening a pull request, make sure:
 - All required checks and tests pass.
 - Documentation is updated when needed.
 - There are no unresolved review comments.
+- Accessibility is considered, and your pull request notes how you checked. See [ACCESSIBILITY.md](ACCESSIBILITY.md).
 
 Unless a repository specifies otherwise, pull requests are merged using **Squash and Merge** to keep the commit history clean and easy to follow.
 
@@ -288,5 +291,6 @@ Thank you for helping make **Plizent** better.
 
 - Read the [README](README.md)
 - Follow our [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+- Report an accessibility barrier using [ACCESSIBILITY.md](ACCESSIBILITY.md)
 
 Thank you for helping make **Plizent** better!
